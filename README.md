@@ -70,6 +70,7 @@ This repository provides a curated collection of OSINT tools and resources.
 - [DetectDee](https://github.com/piaolin/DetectDee) - Finds social media profiles based on username, email, or phone.  
 - [Social Analyzer](https://github.com/qeeqbox/social-analyzer) - Supports username and email searches.  
 - [Instant Username Search](https://instantusername.com/) - Checks username availability on various platforms.  
+- [UserSearch](https://usersearch.com/) - Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 
 ### **Data Visualization and Automation**
 - [Maltego](https://www.maltego.com/) - Powerful data visualization tool.  
